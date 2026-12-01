@@ -9,7 +9,6 @@ Aplikasi mobile pencatatan **Laporan Kondisi Lapangan** berbasis **React Native 
 
 ## Hasil Screenshot Aplikasi
 
-Berikut dokumentasi hasil pengujian langsung aplikasi menggunakan contoh data kondisi lapangan di sekitar **Kampus Universitas Langlangbuana (Jl. Karapitan / Lengkong, Bandung)**:
 
 | 1. Tampilan Awal (Kosong) | 2. Daftar Laporan (Create & Read) |
 | :---: | :---: |
