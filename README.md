@@ -7,6 +7,22 @@ Aplikasi mobile pencatatan **Laporan Kondisi Lapangan** berbasis **React Native 
 
 ---
 
+## Hasil Screenshot Aplikasi
+
+Berikut dokumentasi hasil pengujian langsung aplikasi menggunakan contoh data kondisi lapangan di sekitar **Kampus Universitas Langlangbuana (Jl. Karapitan / Lengkong, Bandung)**:
+
+| 1. Tampilan Awal (Kosong) | 2. Daftar Laporan (Create & Read) |
+| :---: | :---: |
+| <img src="./screenshots/01-tampilan-awal.png" alt="Tampilan Awal Aplikasi" width="260" /> | <img src="./screenshots/02-daftar-laporan.png" alt="Daftar Laporan 3 Status" width="260" /> |
+| *Tampilan awal form input & daftar kosong saat database baru diinisialisasi.* | *Daftar 3 laporan lengkap dengan badge **Bahaya**, **Perlu Perbaikan**, dan **Aman**.* |
+
+| 3. Mode Edit Laporan | 4. Hasil Setelah Update |
+| :---: | :---: |
+| <img src="./screenshots/03-mode-edit.png" alt="Mode Edit Laporan" width="260" /> | <img src="./screenshots/04-setelah-update.png" alt="Hasil Setelah Update" width="260" /> |
+| *Data laporan otomatis dimuat ke form dengan tombol **Update Laporan** & **Batal**.* | *Status drainase Depan Halte Cikawao berhasil diperbarui menjadi **Aman**.* |
+
+---
+
 ## 1. Cara Menjalankan Aplikasi
 
 ### Prasyarat
@@ -116,6 +132,7 @@ MobileProgramming_Session9/
 ├── package.json        # Daftar dependensi dan skrip npm
 ├── tsconfig.json       # Konfigurasi TypeScript (strict mode)
 ├── assets/             # Ikon dan aset gambar bawaan aplikasi
+├── screenshots/        # Dokumentasi screenshot hasil pengujian aplikasi
 └── README.md           # Dokumentasi proyek
 ```
 
